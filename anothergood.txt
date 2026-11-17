@@ -1,3 +1,7 @@
+0.0.0.0 www.catsarch.com
+0.0.0.0 catsarch.com
+0.0.0.0 www.nitter.catsarch.com
+0.0.0.0 nitter.catsarch.com
 0.0.0.0 www.goyimx.com
 0.0.0.0 goyimx.com
 0.0.0.0 www.d420.net
