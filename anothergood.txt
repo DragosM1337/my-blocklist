@@ -1,3 +1,9 @@
+0.0.0.0 video.twimg.com
+0.0.0.0 www.video.twimg.com
+0.0.0.0 api.sorsa.io
+0.0.0.0 www.api.sorsa.io
+0.0.0.0 twit.ninja
+0.0.0.0 www.twit.ninja
 0.0.0.0 www.hicreator.ai
 0.0.0.0 hicreator.ai
 0.0.0.0 www.keep.md
